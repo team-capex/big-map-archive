@@ -17,6 +17,7 @@ div.item.item-right {
 .logo-left{
     padding-left: 50px!important;
     max-width: 150px !important;
+    width: 120px;
 }
 
 .logo-right {
@@ -48,6 +49,7 @@ div#rdm-burger-toggle {
 @media only screen and (min-width: 644px) {
     .outer-navbar {
         background-size: contain; // background image will scale, will try to fit the content area, but will keep its aspect ratio
+	background-repeat: repeat-x;
         background-position: center center;
     }
 }
@@ -182,6 +184,10 @@ div.ui.login.segment.padded span {
 .cover-page {
     background-image: linear-gradient(12deg, #195c61, #195c61 15%, rgba(44,138,75, 0.69));
     background-color: #195c61 !important;
+}
+
+#frontpage-search-bar h1.ui.header.inverted {
+    color: black;
 }
 
 p.reset {
