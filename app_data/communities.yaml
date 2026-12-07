@@ -124,10 +124,21 @@
     record_policy: open
     review_policy: open
   slug: materialscommons
-  logo: ./static/images/MatCommons.png
+  logo: ./static/images/mc-keyvisual-one-unit-many-partners-tile_trimmed.png
   metadata:
     title: Materials Commons
     description: Enhance materials research in EU by establishing a federated digital infrastructure that seamlessly connects researchers from both industry and academia
     website: https://www.materialscommons.eu/
     organizations: [{"name": "Materials Commons"}]
-    
+- access:
+    visibility: restricted
+    member_policy: closed
+    record_policy: open
+    review_policy: open
+  slug: bright
+  logo: ./static/images/BRIGHT.png
+  metadata:
+    title: BRIGHT
+    description: Develop research-based, innovative, transformative biotechnology solutions to catalyse the green transition
+    website: https://bright.dtu.dk/
+    organizations: [{"name": "BRIGHT"}]    
